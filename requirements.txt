@@ -1,0 +1,7 @@
+numpy
+matplotlib
+Pillow
+scikit-learn
+scikit-image
+tensorflow
+opencv-contrib-python
